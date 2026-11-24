@@ -403,29 +403,6 @@ img {
   flex-wrap: wrap;
 }
 
-.pf-education {
-  padding: 4rem 0;
-  background: #fff;
-  border-top: 1px solid #eee;
-}
-
-.pf-education-inner {
-  max-width: 900px;
-  margin: 0 auto;
-  padding: 0 2rem;
-  text-align: center;
-}
-
-.pf-education-inner h3 {
-  font-family: var(--font-display);
-  color: #1a1a1a;
-  margin-bottom: 0.35rem;
-}
-
-.pf-education-inner p {
-  color: #777;
-}
-
 .pf-floating-img {
   width: 420px;
   height: auto;
