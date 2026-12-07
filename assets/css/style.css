@@ -781,8 +781,8 @@ img {
 .portfolio-page main .pf-expertise-strip { order: 2; }
 .portfolio-page main .pf-social-bar { order: 3; }
 .portfolio-page main .pf-projects { order: 4; }
-.portfolio-page main .pf-experience { order: 5; }
-.portfolio-page main .pf-services { order: 6; }
+.portfolio-page main .pf-services { order: 5; }
+.portfolio-page main .pf-experience { order: 6; }
 .portfolio-page main .pf-articles-section { order: 7; }
 .portfolio-page main .pf-wip-section { order: 8; }
 .portfolio-page main .pf-skills { order: 9; }
@@ -810,18 +810,7 @@ img {
 
 .pf-exp-company {
   font-family: var(--font-display);
-  display: block;
-  font-size: 0.78rem;
-  font-weight: 700;
-  color: #b55a3c;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  margin-bottom: 0.35rem;
-}
-
-.pf-exp-role {
-  font-family: var(--font-display);
-  font-size: 1.2rem;
+  font-size: 1.15rem;
   font-weight: 700;
   color: #1a1a1a;
   margin-bottom: 0.2rem;
@@ -856,19 +845,6 @@ img {
   color: #666;
   line-height: 1.7;
   margin-bottom: 1rem;
-}
-
-.pf-exp-detail ul {
-  margin: 0 0 1rem;
-  padding-left: 1.1rem;
-  color: #666;
-  font-size: 0.88rem;
-  line-height: 1.7;
-}
-
-.pf-exp-detail li {
-  margin-bottom: 0.35rem;
-  padding-left: 0.2rem;
 }
 
 .pf-exp-tags {
